@@ -5,6 +5,9 @@ date: 2026-12-20 00:00:00 +0800
 tags: [AI]
 description: "过去一年，你用的 AI 工具大概换过好几轮：先是 Claude Code，后来 Codex 追上来，近两个月 Gemini Neon 额度大方，最近 GPT-6.3 Astra Codex 又发布了。"
 lang: zh-CN
+notion_id: 43d9d9cd5c0f816d937eed2097fe7af9
+redirect_from:
+  - /2026/12/20/notion-43d9d9cd5c0f816d937eed2097fe7af9/
 ---
 
 过去一年，你用的 AI 工具大概换过好几轮：先是 Claude Code，后来 Codex 追上来，近两个月 Gemini Neon 额度大方，最近 GPT-6.3 Astra Codex 又发布了。

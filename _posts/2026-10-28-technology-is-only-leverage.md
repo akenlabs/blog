@@ -5,6 +5,9 @@ date: 2026-10-28 00:00:00 +0800
 tags: [商业, AI]
 description: "# 技术只是杠杆，底层更重要"
 lang: zh-CN
+notion_id: 4089d9cd5c0f819fa94cf226285d9028
+redirect_from:
+  - /2026/10/28/notion-4089d9cd5c0f819fa94cf226285d9028/
 ---
 
 # 技术只是杠杆，底层更重要

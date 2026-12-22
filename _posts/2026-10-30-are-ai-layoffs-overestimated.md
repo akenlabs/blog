@@ -5,6 +5,9 @@ date: 2026-10-30 00:00:00 +0800
 tags: [管理, 商业, AI]
 description: "# AI带来的实际裁员被高估？"
 lang: zh-CN
+notion_id: 40b9d9cd5c0f81a4895fdb697f09fdd0
+redirect_from:
+  - /2026/10/30/notion-40b9d9cd5c0f81a4895fdb697f09fdd0/
 ---
 
 # AI带来的实际裁员被高估？

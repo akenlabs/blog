@@ -5,6 +5,9 @@ date: 2026-11-01 00:00:00 +0800
 tags: [管理, 商业]
 description: "# 假装事情比实际发展的顺利"
 lang: zh-CN
+notion_id: 40b9d9cd5c0f81c6ab06d407fcf603fd
+redirect_from:
+  - /2026/11/01/notion-40b9d9cd5c0f81c6ab06d407fcf603fd/
 ---
 
 # 假装事情比实际发展的顺利

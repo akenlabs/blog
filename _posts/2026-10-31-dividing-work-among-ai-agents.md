@@ -5,6 +5,9 @@ date: 2026-10-31 00:00:00 +0800
 tags: [管理, 商业, 成长]
 description: "# AI落地实操之智能体分工协作"
 lang: zh-CN
+notion_id: 40b9d9cd5c0f81f18a75caf55521922e
+redirect_from:
+  - /2026/10/31/notion-40b9d9cd5c0f81f18a75caf55521922e/
 ---
 
 # AI落地实操之智能体分工协作

@@ -5,6 +5,9 @@ date: 2026-11-19 00:00:00 +0800
 tags: [AI]
 description: "没有调查，就没有发言权。 -- 毛选"
 lang: zh-CN
+notion_id: 41f9d9cd5c0f812598f9de0291ba19b0
+redirect_from:
+  - /2026/11/19/notion-41f9d9cd5c0f812598f9de0291ba19b0/
 ---
 
 没有调查，就没有发言权。 -- 毛选

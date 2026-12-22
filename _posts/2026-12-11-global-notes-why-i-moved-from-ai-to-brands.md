@@ -5,6 +5,9 @@ date: 2026-12-11 00:00:00 +0800
 tags: [管理, 商业, AI]
 description: "今年花了不少时间探索 AI 培训和商业化咨询，但最后我把精力放到了品牌出海。"
 lang: zh-CN
+notion_id: 4339d9cd5c0f813e94f0da94a08279af
+redirect_from:
+  - /2026/12/11/notion-4339d9cd5c0f813e94f0da94a08279af/
 ---
 
 今年花了不少时间探索 AI 培训和商业化咨询，但最后我把精力放到了品牌出海。

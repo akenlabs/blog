@@ -5,6 +5,9 @@ date: 2026-11-09 00:00:00 +0800
 tags: [AI]
 description: "# 放下，勿干涉"
 lang: zh-CN
+notion_id: 41a9d9cd5c0f81249ee7fb64c034e295
+redirect_from:
+  - /2026/11/09/notion-41a9d9cd5c0f81249ee7fb64c034e295/
 ---
 
 # 放下，勿干涉

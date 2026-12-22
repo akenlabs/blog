@@ -5,6 +5,9 @@ date: 2026-10-28 00:00:00 +0800
 tags: [成长]
 description: "# 昨天刷到一条反人性的推特，呼吁 “struggle together”"
 lang: zh-CN
+notion_id: 4089d9cd5c0f81108b6befb1bdf2388f
+redirect_from:
+  - /2026/10/28/notion-4089d9cd5c0f81108b6befb1bdf2388f/
 ---
 
 # 昨天刷到一条反人性的推特，呼吁 “struggle together”

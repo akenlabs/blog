@@ -5,6 +5,9 @@ date: 2026-11-15 00:00:00 +0800
 tags: [管理, AI]
 description: "# AI社区实操问答--任务隔离与知识复用"
 lang: zh-CN
+notion_id: 41a9d9cd5c0f81498c2aeb700f88cf34
+redirect_from:
+  - /2026/11/15/notion-41a9d9cd5c0f81498c2aeb700f88cf34/
 ---
 
 # AI社区实操问答--任务隔离与知识复用

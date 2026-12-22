@@ -5,6 +5,9 @@ date: 2026-10-28 00:00:00 +0800
 tags: [AI]
 description: "# 最近新启动出海业务，找了一圈讲师资料在学"
 lang: zh-CN
+notion_id: 4089d9cd5c0f811aaaf9d4710c43ecf3
+redirect_from:
+  - /2026/10/28/notion-4089d9cd5c0f811aaaf9d4710c43ecf3/
 ---
 
 # 最近新启动出海业务，找了一圈讲师资料在学

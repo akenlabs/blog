@@ -5,6 +5,9 @@ date: 2026-12-09 00:00:00 +0800
 tags: [商业, 成长]
 description: "前段时间启动跨境业务后，我一直在想怎么用最短时间熟悉这个领域。"
 lang: zh-CN
+notion_id: 4329d9cd5c0f8122a4cfc7d5bb08df62
+redirect_from:
+  - /2026/12/09/notion-4329d9cd5c0f8122a4cfc7d5bb08df62/
 ---
 
 前段时间启动跨境业务后，我一直在想怎么用最短时间熟悉这个领域。

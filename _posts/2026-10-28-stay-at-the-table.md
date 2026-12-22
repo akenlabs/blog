@@ -5,6 +5,9 @@ date: 2026-10-28 00:00:00 +0800
 tags: [管理, 商业]
 description: "# 留在牌桌"
 lang: zh-CN
+notion_id: 4089d9cd5c0f817c9e06e31d47379a39
+redirect_from:
+  - /2026/10/28/notion-4089d9cd5c0f817c9e06e31d47379a39/
 ---
 
 # 留在牌桌

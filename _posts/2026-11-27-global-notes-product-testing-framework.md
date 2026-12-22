@@ -5,6 +5,9 @@ date: 2026-11-27 00:00:00 +0800
 tags: [商业]
 description: "每一次测品，就像打一手德扑"
 lang: zh-CN
+notion_id: 4269d9cd5c0f8186a77acc985af87ae1
+redirect_from:
+  - /2026/11/27/notion-4269d9cd5c0f8186a77acc985af87ae1/
 ---
 
 每一次测品，就像打一手德扑

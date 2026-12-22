@@ -5,6 +5,9 @@ date: 2026-12-14 00:00:00 +0800
 tags: [AI]
 description: "今天跑通了一套飞书安克录音豆全自动整理工作流 - 不用再手动触发，做到全自动整理纪要+更新知识库，实现 human on the loop。"
 lang: zh-CN
+notion_id: 4379d9cd5c0f81a0bff3d38488c0457b
+redirect_from:
+  - /2026/12/14/notion-4379d9cd5c0f81a0bff3d38488c0457b/
 ---
 
 今天跑通了一套飞书安克录音豆全自动整理工作流 - 不用再手动触发，做到全自动整理纪要+更新知识库，实现 human on the loop。

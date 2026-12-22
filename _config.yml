@@ -13,6 +13,7 @@ permalink: /:year/:month/:day/:title/
 
 plugins:
   - jekyll-feed
+  - jekyll-redirect-from
   - jekyll-seo-tag
   - jekyll-sitemap
 
