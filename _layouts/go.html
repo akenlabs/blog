@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="refresh" content="1;url={{ page.target }}">
+  <title>{{ page.title | default: "正在跳转" }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  {% if site.cloudflare_analytics_token %}
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "{{ site.cloudflare_analytics_token }}"}'></script>
+  {% endif %}
+</head>
+<body>
+  <div class="site-shell">
+    <main id="main">
+      <p>正在前往 FlowUs……</p>
+      <p>没有自动跳转？<a href="{{ page.target }}">点这里打开</a></p>
+    </main>
+  </div>
+</body>
+</html>
